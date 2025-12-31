@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人空间</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* 头部样式 */
+        header {
+            background: linear-gradient(135deg, #6366f1, #a855f7);
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid white;
+            margin-bottom: 20px;
+        }
+
+        /* 导航栏样式 */
+        nav {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            padding: 8px 16px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: #6366f1;
+            color: white;
+        }
+
+        /* 内容区域样式 */
+        .content {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #6366f1;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 10px;
+        }
+
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+
+            .container {
+                padding: 10px;
+            }
+        }
+
+        .project-item {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .project-item h3 {
+            color: #4f46e5;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .section ul {
+            list-style-position: inside;
+            padding-left: 20px;
+        }
+
+        .section ul li {
+            margin-bottom: 8px;
+        }
+
+        strong {
+            color: #4f46e5;
+        }
+
+        .education-info {
+            margin-bottom: 15px;
+        }
+
+        header p {
+            margin-top: 5px;
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .skill-category {
+            margin-bottom: 20px;
+            padding: 15px;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+        }
+
+        .skill-category h3 {
+            color: #4f46e5;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+            border-bottom: 1px solid #e5e7eb;
+            padding-bottom: 5px;
+        }
+
+        .award-item {
+            margin-bottom: 20px;
+            padding: 15px;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+        }
+
+        .award-item h3 {
+            color: #4f46e5;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .award-item ul li {
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .award-item ul li:before {
+            content: "🏆";
+            position: absolute;
+            left: -5px;
+            top: 0;
+        }
+
+        .project-item {
+            border-left: 4px solid #6366f1;
+            padding-left: 20px;
+        }
+
+        .contact-info {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .contact-info p {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .contact-info i {
+            color: #6366f1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="https://via.placeholder.com/150" alt="头像" class="profile-img">
+            <h1>胡梦娇的个人空间</h1>
+            <p>计算机科学与技术专业 / 江苏第二师范学院</p>
+            <p>大三在读 / 追求技术梦想的程序媛</p>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#skills">技能特长</a></li>
+                <li><a href="#projects">项目经历</a></li>
+                <li><a href="#education">教育背景</a></li>
+                <li><a href="#awards">获奖经历</a></li>
+                <li><a href="#contact">联系方式</a></li>
+            </ul>
+        </nav>
+
+        <div class="content">
+            <div class="section" id="about">
+                <h2>关于我</h2>
+                <p>你好！我是胡梦娇，就读于江苏第二师范学院计算机科学与技术专业，现为大三学生。</p>
+                <p>我热爱编程和技术创新，致力于在计算机科学领域不断探索和进步。在校期间，我积极参与专业课程学习，同时也注重实践项目经验的积累。</p>
+            </div>
+
+            <div class="section" id="skills">
+                <h2>技能特长</h2>
+                <div class="skill-category">
+                    <h3>编程语言</h3>
+                    <ul>
+                        <li>Java：熟练掌握面向对象编程，了解JVM原理</li>
+                        <li>Python：能够进行数据分析和网络爬虫开发</li>
+                        <li>C++：理解指针和内存管理机制</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Web开发</h3>
+                    <ul>
+                        <li>前端：熟练使用HTML5/CSS3/JavaScript</li>
+                        <li>框架：了解Vue.js、React基础</li>
+                        <li>响应式：掌握移动端适配技术</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>数据库</h3>
+                    <ul>
+                        <li>MySQL：能够进行数据库设计和优化</li>
+                        <li>Redis：理解缓存原理和使用场景</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section" id="projects">
+                <h2>项目经历</h2>
+                <div class="project-item">
+                    <h3>个人空间网站开发</h3>
+                    <p>- 使用HTML5/CSS3开发的响应式个人主页</p>
+                    <p>- 实现了自适应布局和现代化的UI设计</p>
+                    <p>- 运用Flex布局实现页面结构的灵活组织</p>
+                    <p>- 添加渐变色和阴影效果提升视觉体验</p>
+                </div>
+                <div class="project-item">
+                    <h3>学生信息管理系统</h3>
+                    <p>- 基于Java + MySQL开发的管理系统</p>
+                    <p>- 实现学生信息的CRUD操作和数据可视化</p>
+                    <p>- 使用Spring Boot框架搭建后端服务</p>
+                    <p>- 前端使用Vue.js实现动态交互</p>
+                </div>
+                <div class="project-item">
+                    <h3>校园二手交易平台</h3>
+                    <p>- 微信小程序开发</p>
+                    <p>- 实现用户注册、商品发布、在线交易等功能</p>
+                    <p>- 使用云开发实现数据存储和用户认证</p>
+                </div>
+            </div>
+
+            <div class="section" id="education">
+                <h2>教育背景</h2>
+                <p><strong>江苏第二师范学院</strong></p>
+                <p>计算机科学与技术专业 | 2021-2025</p>
+                <p>主修课程：</p>
+                <ul>
+                    <li>数据结构与算法</li>
+                    <li>计算机组成原理</li>
+                    <li>操作系统</li>
+                    <li>计算机网络</li>
+                    <li>软件工程</li>
+                </ul>
+            </div>
+
+            <div class="section" id="awards">
+                <h2>获奖经历</h2>
+                <div class="award-item">
+                    <h3>2023年</h3>
+                    <ul>
+                        <li>蓝桥杯程序设计大赛省级二等奖</li>
+                        <li>中国大学生计算机设计大赛校级一等奖</li>
+                        <li>校级优秀学生干部</li>
+                    </ul>
+                </div>
+                <div class="award-item">
+                    <h3>2022年</h3>
+                    <ul>
+                        <li>国家励志奖学金</li>
+                        <li>校级三好学生</li>
+                        <li>学院程序设计大赛优秀奖</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section" id="contact">
+                <h2>联系方式</h2>
+                <p>邮箱：[你的邮箱]</p>
+                <p>GitHub：[你的GitHub主页]</p>
+                <p>所在地：江苏省南京市</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html> 

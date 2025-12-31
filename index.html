@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人主页 | Personal Portfolio</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&family=Ma+Shan+Zheng&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor2"></div>
+
+    <!-- Anime Style Background -->
+    <div class="anime-bg">
+        <div class="sakura"></div>
+        <div class="sakura"></div>
+        <div class="sakura"></div>
+        <div class="sakura"></div>
+        <div class="sakura"></div>
+        <div class="sakura"></div>
+        <div class="sakura"></div>
+        <div class="sakura"></div>
+        <div class="sakura"></div>
+        <div class="sakura"></div>
+        <div class="sakura"></div>
+        <div class="sakura"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">MySpace.</div>
+        <ul class="nav-links">
+            <li><a href="#home">首页</a></li>
+            <li><a href="#about">关于我</a></li>
+            <li><a href="#education">教育</a></li>
+            <li><a href="#awards">获奖</a></li>
+            <li><a href="#skills">技能</a></li>
+            <li><a href="#hobbies">兴趣</a></li>
+            <li><a href="#favorites">喜爱</a></li>
+            <li><a href="#contact">联系</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="animate-text">你好，我是 <span class="highlight">杨东泽</span></h1>
+                <p class="subtitle">欢迎来到我的个人世界</p>
+                <a href="#about" class="btn-primary">了解更多</a>
+                <p class="nickname-text">也可以称我 <span class="highlight-name">【令狐羽云】</span> ~</p>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="hero-img-box">
+                    <img src="picture/shouye.jpg" alt="Welcome">
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">关于我</h2>
+            <div class="about-content-redesigned">
+                <div class="about-card-glass">
+                    <div class="about-left">
+                        <div class="profile-frame">
+                            <img src="picture/ydz.jpg" alt="杨东泽">
+                            <div class="frame-decoration"></div>
+                        </div>
+                    </div>
+                    <div class="about-right">
+                        <div class="about-header">
+                            <span class="sub-heading">Personal Profile</span>
+                            <h3>关于我</h3>
+                        </div>
+                        <p class="bio-text">
+                            我是23届计科2班的学生，一名热爱编程、追求极致体验的开发者。我活泼开朗，与人和睦，人际关系很好，同时也钻研向上~ 热爱生活的十月小天秤一枚~
+                            <br><br>
+                            我喜欢探索技术，总相信一句格言 <span class="quote">" 你那么年轻，你什么都会有的! "</span>
+                        </p>
+
+                        <div class="info-cards">
+                            <div class="info-box">
+                                <div class="icon-box"><i class="fas fa-user"></i></div>
+                                <div class="info-text">
+                                    <span>姓名</span>
+                                    <p>杨东泽</p>
+                                </div>
+                            </div>
+                            <div class="info-box">
+                                <div class="icon-box"><i class="fas fa-birthday-cake"></i></div>
+                                <div class="info-text">
+                                    <span>年龄</span>
+                                    <p>20岁</p>
+                                </div>
+                            </div>
+                            <div class="info-box">
+                                <div class="icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                                <div class="info-text">
+                                    <span>坐标</span>
+                                    <p>中国，南京</p>
+                                </div>
+                            </div>
+                            <div class="info-box">
+                                <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                                <div class="info-text">
+                                    <span>邮箱</span>
+                                    <p>linghuyuyun@outlook.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section bg-darker">
+        <div class="container">
+            <h2 class="section-title">教育背景</h2>
+
+            <div class="edu-header">
+                <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+                <div class="edu-details">
+                    <h3>江苏第二师范学院</h3>
+                    <p class="edu-meta">2023 - 至今 | 计算机科学与技术</p>
+                    <p class="edu-role"><i class="fas fa-star"></i> 职责：学习委员</p>
+                </div>
+                <div class="edu-image-wrapper">
+                    <div class="edu-img-box">
+                        <img src="picture/jiaoyu.jpg" alt="Education">
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">大二 (Sophomore)</div>
+                    <div class="timeline-content">
+                        <h3>核心专业课</h3>
+                        <div class="course-tags">
+                            <span>数据库</span>
+                            <span>操作系统</span>
+                            <span>Java</span>
+                            <span>计算机网络</span>
+                            <span>计算机组成原理</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">大一 (Freshman)</div>
+                    <div class="timeline-content">
+                        <h3>基础学科</h3>
+                        <div class="course-tags">
+                            <span>C++</span>
+                            <span>数据结构</span>
+                            <span>高等数学</span>
+                            <span>汇编语言</span>
+                            <span>模电与数电</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section id="awards" class="section bg-darker">
+        <div class="container">
+            <h2 class="section-title">获奖经历</h2>
+            <div class="awards-container">
+                <div class="award-item">
+                    <div class="award-icon"><i class="fas fa-trophy"></i></div>
+                    <div class="award-content">
+                        <h3>蓝桥杯程序设计大赛</h3>
+                        <p>省二等奖 | 2025年</p>
+                        <div class="award-img-box">
+                            <img src="picture/获奖经历/蓝桥杯.jpg" alt="蓝桥杯证书">
+                        </div>
+                    </div>
+                </div>
+                <div class="award-item">
+                    <div class="award-icon"><i class="fas fa-signal"></i></div>
+                    <div class="award-content">
+                        <h3>大唐杯通信技术大赛</h3>
+                        <p>省二等奖 | 2025年</p>
+                        <div class="award-img-box">
+                            <img src="picture/获奖经历/大唐杯.jpg" alt="大唐杯证书">
+                        </div>
+                    </div>
+                </div>
+                <div class="award-item">
+                    <div class="award-icon"><i class="fas fa-user-graduate"></i></div>
+                    <div class="award-content">
+                        <h3>校三好学生</h3>
+                        <p>2024年、2025年</p>
+                        <div class="award-img-box">
+                            <img src="picture/获奖经历/三好学生.jpeg" alt="三好学生证书">
+                        </div>
+                    </div>
+                </div>
+                <div class="award-item">
+                    <div class="award-icon"><i class="fas fa-database"></i></div>
+                    <div class="award-content">
+                        <h3>数据库系统工程师</h3>
+                        <p>中级认证 | 2025年</p>
+                        <div class="award-img-box">
+                            <img src="picture/获奖经历/数据库.jpg" alt="数据库证书">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">技能特长</h2>
+            <div class="skills-grid">
+                <!-- HTML5 & CSS3 -->
+                <div class="skill-card">
+                    <div class="skill-icon" style="color: #e34f26;"><i class="fab fa-html5"></i></div>
+                    <div class="skill-info">
+                        <h3>HTML5 & CSS3</h3>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar-fill" style="width: 90%; background: #e34f26;"></div>
+                        </div>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                </div>
+                <!-- JavaScript -->
+                <div class="skill-card">
+                    <div class="skill-icon" style="color: #f7df1e;"><i class="fab fa-js"></i></div>
+                    <div class="skill-info">
+                        <h3>JavaScript</h3>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar-fill" style="width: 80%; background: #f7df1e;"></div>
+                        </div>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                </div>
+                <!-- Python -->
+                <div class="skill-card">
+                    <div class="skill-icon" style="color: #3776ab;"><i class="fab fa-python"></i></div>
+                    <div class="skill-info">
+                        <h3>Python</h3>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar-fill" style="width: 70%; background: #3776ab;"></div>
+                        </div>
+                        <span class="skill-percent">70%</span>
+                    </div>
+                </div>
+                <!-- C/C++ -->
+                <div class="skill-card">
+                    <div class="skill-icon" style="color: #00599C;"><i class="fas fa-code"></i></div>
+                    <div class="skill-info">
+                        <h3>C/C++</h3>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar-fill" style="width: 85%; background: #00599C;"></div>
+                        </div>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                </div>
+                <!-- Database -->
+                <div class="skill-card">
+                    <div class="skill-icon" style="color: #00758f;"><i class="fas fa-database"></i></div>
+                    <div class="skill-info">
+                        <h3>数据库 (Database)</h3>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar-fill" style="width: 80%; background: #00758f;"></div>
+                        </div>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hobbies Section -->
+    <section id="hobbies" class="section bg-darker">
+        <div class="container">
+            <h2 class="section-title">兴趣爱好</h2>
+            <div class="hobbies-grid">
+                <div class="hobby-card">
+                    <i class="fas fa-camera"></i>
+                    <h3>摄影</h3>
+                    <p>记录生活中的美好瞬间，捕捉光影的艺术。</p>
+                </div>
+                <div class="hobby-card">
+                    <i class="fas fa-gamepad"></i>
+                    <h3>游戏</h3>
+                    <p>在虚拟世界中探索，体验不同的故事与冒险。</p>
+                </div>
+                <div class="hobby-card">
+                    <i class="fas fa-plane"></i>
+                    <h3>旅行</h3>
+                    <p>读万卷书，行万里路，感受世界的广阔。</p>
+                </div>
+            </div>
+
+            <!-- Photography Gallery -->
+            <div class="photo-gallery-section">
+                <h3 class="gallery-title">摄影作品展示</h3>
+                <div class="photo-grid">
+                    <div class="photo-item"><img src="picture/生活1/1.jpg" alt="Photo 1"></div>
+                    <div class="photo-item"><img src="picture/生活1/2.jpg" alt="Photo 2"></div>
+                    <div class="photo-item"><img src="picture/生活1/3.jpg" alt="Photo 3"></div>
+                    <div class="photo-item"><img src="picture/生活1/4.jpg" alt="Photo 4"></div>
+                    <div class="photo-item"><img src="picture/生活1/5.jpg" alt="Photo 5"></div>
+                    <div class="photo-item"><img src="picture/生活1/6.jpg" alt="Photo 6"></div>
+                </div>
+            </div>
+
+            <!-- Game Gallery -->
+            <div class="game-gallery-section">
+                <h3 class="gallery-title">游戏精彩瞬间</h3>
+                <div class="gallery-container">
+                    <div class="gallery-track">
+                        <div class="gallery-item"><img src="picture/游戏/1.jpg" alt="Game 1"></div>
+                        <div class="gallery-item"><img src="picture/游戏/7.jpeg" alt="Game 2"></div>
+                        <div class="gallery-item"><img src="picture/游戏/3.jpg" alt="Game 3"></div>
+                        <div class="gallery-item"><img src="picture/游戏/4.jpg" alt="Game 4"></div>
+                        <div class="gallery-item"><img src="picture/游戏/5.jpg?v=1" alt="Game 5"></div>
+                        <div class="gallery-item"><img src="picture/游戏/6.jpg?v=1" alt="Game 6"></div>
+                        <!-- Duplicate for infinite scroll -->
+                        <div class="gallery-item"><img src="picture/游戏/1.jpg?v=1" alt="Game 1"></div>
+                        <div class="gallery-item"><img src="picture/游戏/7.jpeg?v=1" alt="Game 2"></div>
+                        <div class="gallery-item"><img src="picture/游戏/3.jpg?v=1" alt="Game 3"></div>
+                        <div class="gallery-item"><img src="picture/游戏/4.jpg?v=1" alt="Game 4"></div>
+                        <div class="gallery-item"><img src="picture/游戏/5.jpg?v=1" alt="Game 5"></div>
+                        <div class="gallery-item"><img src="picture/游戏/6.jpg?v=1" alt="Game 6"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Travel Gallery -->
+            <div class="travel-gallery-section">
+                <h3 class="gallery-title">旅行足迹</h3>
+                <div class="travel-grid">
+                    <div class="travel-item"><img src="picture/生活2/1.jpg" alt="Travel 1"></div>
+                    <div class="travel-item"><img src="picture/生活2/2.jpg" alt="Travel 2"></div>
+                    <div class="travel-item"><img src="picture/生活2/3.jpg" alt="Travel 3"></div>
+                    <div class="travel-item"><img src="picture/生活2/4.jpg" alt="Travel 4"></div>
+                    <div class="travel-item"><img src="picture/生活2/5.jpg" alt="Travel 5"></div>
+                    <div class="travel-item"><img src="picture/生活2/6.png" alt="Travel 6"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Favorites Section (Music & Movies) -->
+    <section id="favorites" class="section">
+        <div class="container">
+            <h2 class="section-title">我的最爱</h2>
+
+            <div class="favorites-wrapper">
+                <div class="fav-column">
+                    <h3><i class="fas fa-music"></i> 喜欢的音乐</h3>
+                    <div class="music-grid">
+                        <div class="music-card">
+                            <div class="music-img-wrapper">
+                                <img src="picture/音乐电影/音乐2.jpg" alt="Cover RADWIMPS">
+                                <div class="music-overlay">
+                                    <div class="playing-animation">
+                                        <span></span><span></span><span></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="music-info">
+                                <h4>Cover RADWIMPS</h4>
+                                <audio controls>
+                                    <source src="音频/Cover RADWIMPS.mp3" type="audio/mpeg">
+                                    您的浏览器不支持音频播放。
+                                </audio>
+                            </div>
+                        </div>
+                        <div class="music-card">
+                            <div class="music-img-wrapper">
+                                <img src="picture/音乐电影/音乐1.jpg" alt="Shakira - Try Everything">
+                                <div class="music-overlay">
+                                    <div class="playing-animation">
+                                        <span></span><span></span><span></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="music-info">
+                                <h4>Shakira - Try Everything</h4>
+                                <audio controls>
+                                    <source src="音频/Shakira - Try Everything.mp3" type="audio/mpeg">
+                                    您的浏览器不支持音频播放。
+                                </audio>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="fav-column">
+                    <h3><i class="fas fa-film"></i> 喜欢的影视</h3>
+                    <div class="movie-grid">
+                        <div class="movie-card">
+                            <div class="movie-img-box">
+                                <img src="picture/音乐电影/凡人修仙传.jpg" alt="凡人修仙传">
+                            </div>
+                            <h4>凡人修仙传</h4>
+                        </div>
+                        <div class="movie-card">
+                            <div class="movie-img-box">
+                                <img src="picture/音乐电影/阿凡达.png" alt="阿凡达">
+                            </div>
+                            <h4>阿凡达</h4>
+                        </div>
+                        <div class="movie-card">
+                            <div class="movie-img-box">
+                                <img src="picture/音乐电影/千与千寻.png" alt="千与千寻">
+                            </div>
+                            <h4>千与千寻</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">联系方式</h2>
+            <div class="contact-content">
+                <p>如果你对我的作品感兴趣，或者有任何问题，欢迎随时联系我！</p>
+                <div class="social-links">
+                    <a href="javascript:alert('微信号: 16651691573')" class="social-btn" title="微信号: 16651691573"><i class="fab fa-weixin"></i></a>
+                    <a href="tencent://message/?uin=2785784559&Site=MySpace&Menu=yes" class="social-btn" title="QQ: 2785784559"><i class="fab fa-qq"></i></a>
+                    <a href="https://github.com/yangdongze10" target="_blank" class="social-btn" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="mailto:linghuyuyun@outlook.com" class="social-btn" title="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="你的名字" required>
+                    <input type="email" placeholder="你的邮箱" required>
+                    <textarea placeholder="你想说的话..." rows="5" required></textarea>
+                    <button type="submit" class="btn-primary">发送消息</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="glass-footer">
+        <div class="footer-content">
+            <div class="footer-logo">MySpace.</div>
+            <p class="footer-quote">" 追逐光，成为光 "</p>
+            <div class="footer-links">
+                <a href="#home">首页</a>
+                <a href="#about">关于</a>
+                <a href="#contact">联系</a>
+            </div>
+            <p class="copyright">&copy; 2025 杨东泽 (Linghu Yuyun). All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
